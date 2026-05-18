@@ -3,7 +3,6 @@ import asyncio
 import pytest
 from src.hal import MockHAL
 from src.orchestrator import CookingOrchestrator, Recipe
-from src.states import Event
 
 
 async def _run_to(orch: CookingOrchestrator, target_state: str, timeout: float = 5.0) -> None:
